@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 """Predict the next few games (today + tomorrow) using haiku_best_vegas.
 This is the spec deliverable: 'predict the results of the next few games'."""
 import pandas as pd

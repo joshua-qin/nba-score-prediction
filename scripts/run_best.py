@@ -1,3 +1,6 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 """Run the BEST haiku config: forced playoff_series workflow + tightened tool descriptions."""
 import pandas as pd
 from experiments import run_experiment, print_table
