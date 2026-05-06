@@ -1,0 +1,3 @@
+Build a harness (model + tools) that allows an agent to predict future NBA game scores given past NBA game scores, news, statistics, etc.
+Optimize the harness against backtesting it on historical results with historical data.
+Use this to predict the results of the next few games and also run it against different providers, different model sizes, different reasoning efforts, etc.

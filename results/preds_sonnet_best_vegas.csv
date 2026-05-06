@@ -1,0 +1,194 @@
+game_id,date,home_team,away_team,pred_home,pred_away,actual_home,actual_away,actual_home_won,pred_home_won,reasoning,home_err,away_err,margin_err
+42500103,2026-04-25,ORL,DET,107,110,113,105,True,False,"Vegas has DET favored by 2.5 on the road with a 215.5 total (implied ORL 106.5 / DET 109.0). I'm largely aligned with Vegas but shade slightly: DET is the superior team (61-23 vs 46-38, elite 107.1 DEF eff), is 29-13 away, and comes in on a win streak after a dominant G2 defensive performance (held ORL to 83 pts / 32.5% FG). The series is tied 1-1, so this G3 at ORL is critical. ORL should bounce back at home from their G2 shooting collapse (25% 3P, 17 TOV), which slightly lifts their score from the Vegas implied 106.5 to 107. The in-series pace (~98-101 possessions) and heightened defense suggest a slightly lower total than 215.5; I'm projecting 217 total which reflects ORL's home bounce-back tempered by DET's defensive identity. DET wins a close, hard-fought road game 110-107 — consistent with the Vegas spread while accounting for the series trends and home-court energy boost for ORL.",6,5,11
+42500124,2026-04-25,ATL,NYK,108,107,98,114,False,True,"Vegas implies ATL 107 / NYK 108.5 (total 215.5), with NYK favored by 1.5. However, several factors justify a slight lean toward ATL:
+
+1. SERIES MOMENTUM: ATL leads 2-1 and has won consecutive games by 1 point each, both at home (G3) and in New York (G2). They have clear psychological momentum.
+
+2. HOME COURT: ATL is hosting Game 4. In this series, the home team won Game 1 (NYK at home) and Game 3 (ATL at home). The pattern favors the home side.
+
+3. PACE & SCORING TREND: All three series games have averaged ~215 combined points at a grinding pace (~98-103). The 215.5 Vegas total is spot-on. Both teams are scoring well below their season averages in this series — NYK is at ~109 pts/game in this series vs. 116.2 season avg; ATL at ~106 vs. 118 avg.
+
+4. NYK OFFENSIVE CONCERNS: NYK's turnovers have risen each game (11→14→15), and their 3P% dropped to 28.6% in G3. FG% has been declining (.475 → .448 → .430). These are troubling trends for a team needing a road win.
+
+5. ATL SHOOTING: ATL shot 39.4% from 3 in G3, their best of the series, and has strong home offensive efficiency.
+
+Final prediction: ATL 108, NYK 107 — another one-possession game with ATL taking a commanding 3-1 series lead at home, consistent with series trends and within the Vegas implied range.",10,7,17
+42500143,2026-04-25,PHX,OKC,105,111,109,121,False,False,"OKC leads the series 2-0 and is the far superior team (66-18 vs. 45-39, elite efficiency differential of +11.2). Vegas has OKC favored by 8.5 on the road with a 212.5 total, implying OKC 110.5, PHX 102. I deviate slightly toward PHX (up to 105) because: (1) PHX is now at home, where they went 25-16 in the regular season and have demonstrated a high ceiling vs. OKC specifically (135-103 blowout win on 4/12); (2) teams in a 0-2 hole at home tend to fight harder in a must-win environment; (3) PHX showed some improvement in Game 2 (107 vs. 84 in G1). OKC stays near Vegas's implied score (111) — their defense held PHX to 84/107 in the first two games, they have fewer turnovers (6 in G1), and their away record (30-11) shows no road issues. Final: PHX 105, OKC 111 — OKC wins but PHX is more competitive at home.",4,10,6
+42500164,2026-04-25,MIN,DEN,114,111,112,96,True,True,"Vegas implied MIN 113.5, DEN 115.0 (DEN -1.5 road favorite) on a 228.5 total. However, several data points favor MIN winning at home:
+
+1. SERIES CONTEXT: MIN leads 2-1. They just demolished DEN 113-96 in G3 at home (17-pt win), and stole G2 in Denver. MIN is on a 2-game win streak with confidence and momentum. DEN is on a 2-game losing skid.
+
+2. MIN'S HOME DOMINANCE: In G3, MIN held DEN to a 92.7 off-eff per 100 and 95.8 def-eff — elite defensive performance. MIN's home record (27-15) is strong, and their last 5-game scoring avg (121.0) is trending above their season avg.
+
+3. DEN'S OFFENSIVE COLLAPSE: In G3, DEN shot 34.1% FG, 25% 3P, recorded only 12 AST — a near-historic offensive breakdown. While some regression to the mean is expected, their off-eff in the last 3 series games has been 108.9 → 110.5 → 92.7. Trending in the wrong direction away from home.
+
+4. TOTAL: The last 3 series games averaged ~221 pts (221, 233, 209). Vegas's 228.5 feels elevated. Both teams' playoff defensive intensity is real. I predict a total around 225, slightly under Vegas.
+
+5. SLIGHT DEVIATION FROM VEGAS: I give MIN the edge at home despite DEN being the slight road favorite — the series momentum, home-court advantage, and DEN's recent shooting struggles support MIN winning G4 by a small margin to go up 3-1.",2,15,13
+42500114,2026-04-26,PHI,BOS,104,109,96,128,False,False,"Vegas implies BOS -5.5 with a 212.5 total (PHI 103.5, BOS 109.0). BOS leads the series 2-1 and is clearly the superior team (58W, off eff 117.9 vs PHI's 46W, off eff 113.0). However, PHI is at home in a must-win Game 4, which will elevate their effort and tempo. The series has settled into a slow pace (~90-92 possessions in Games 2-3), consistently producing totals of 208 in each of the last two games — below Vegas's 212.5 line. BOS has been strong defensively in this series, holding PHI to 91 and 100 in their two wins. I side with Vegas's spread (BOS by ~5) but shade slightly under on the total to ~213, landing on PHI 104 – BOS 109. PHI's home crowd provides a modest boost in a desperate game, but BOS's talent edge and series momentum carry through.",8,19,27
+42500134,2026-04-26,TOR,CLE,110,112,93,89,True,False,"Vegas has CLE favored by 4.5 on the road (implied: TOR 107, CLE 111.5) with a 218.5 total. Key factors: (1) Vegas is the strong prior — CLE (54-31) is the clearly superior team vs. TOR (47-38) and remains the favorite. (2) A strong home-court pattern has dominated this series: the home team has won all 3 games, averaging +15 margin at home. TOR won G3 by 22 at home shooting 60.9% from three with elite offensive efficiency (130.9). (3) TOR is in a must-win Game 4 situation and playing with home-court energy; I bump TOR slightly above their implied 107 to reflect this. (4) Playoff pace has been consistently slow (~95-97), suggesting the total will fall slightly below 218.5. I shade TOR up ~3 points from Vegas's implied line while keeping CLE just ahead for the narrow road win. Final: CLE 112, TOR 110 — a close, competitive game with CLE escaping with a 3-1 series lead.",17,23,6
+42500154,2026-04-26,POR,SAS,104,110,93,114,False,False,"Vegas has SAS favored by 5.5 on the road with a total of 216.5 (implied SAS 111, POR 105.5). SAS is the clearly superior team (64-21, +8.1 net rating, 31-12 away record) and leads the series 2-1, including a dominant 12-point win in Game 3 at Portland. SAS's off/def efficiency is elite vs. POR's near-neutral marks. Series pace has run below season norms (~94-102 pace estimate per game), and POR's offense has been inconsistent (26.3% 3P% in G1, 42-43% FG% throughout). POR is a desperate must-win home team, which may tighten the game defensively but SAS's talent edge and road comfort (31-12 away) is hard to overcome. I'm predicting SAS 110, POR 104 — aligning with Vegas's margin (~6 pts) while shading the total slightly under 216.5 due to expected defensive intensity in a must-win Game 4 environment and the series' trend of lower-pace, contested playoff basketball.",11,4,15
+42500174,2026-04-26,HOU,LAL,106,103,115,96,True,True,"Vegas implied HOU 105.5, LAL 101.0 (HOU -4.5, O/U 206.5). LAL leads the series 3-0 heading into this potential sweep game on HOU's home floor. HOU is in must-win mode facing elimination — historically teams fighting for survival at home generate extra effort — which partially justifies the HOU home-court favorite line. However, LAL has dominated all three games (margins of +9, +7, +4) and HOU has shot poorly throughout the series (FG%: 37.6%, 40.4%, 40.8%) with especially weak 3PT shooting (33%, 24%, 28%). LAL's last-5 opponent average is only 96 ppg. Game 3 played at a higher pace (104) and scored 220 pts; Games 1-2 were 205 and 195 pts at slower paces (~96). O/U of 206.5 seems fair. I'm keeping HOU slightly ahead per the Vegas line, but narrowing the margin slightly from 4.5 to ~3, reflecting LAL's consistent series-long superiority. Final: HOU 106, LAL 103.",9,7,16
+42500104,2026-04-27,ORL,DET,104,107,94,88,True,False,"Vegas has DET favored by 3.5 with a 213.5 total (implied ORL 105, DET 108.5). I'm largely aligned with Vegas on DET winning but shade the total ~5 pts lower based on series pace evidence: all 3 series games have been played at 98–103 pace (well below ORL's 103.1 season avg), and series scoring averages ~207/game. DET is the stronger regular-season team (61-24, Off Eff 114.9 vs ORL's 112.0) and has a strong away record (29-14). ORL leads the series 2-1 and holds home court, adding motivation, but DET's overall quality and Vegas's implied edge support a narrow Detroit road win. Scoring both teams slightly below Vegas implied to reflect playoff defensive intensity and this series' consistent low-pace pattern. Final: ORL 104, DET 107.",10,19,9
+42500144,2026-04-27,PHX,OKC,106,115,122,131,False,False,"Vegas has OKC favored by 11.5 on the road (implied 113.5-102), total 215.5. OKC leads the series 3-0 and has dominated PHX all series (wins by +35, +13, +12). OKC is the league's best team (67-18, 117.3 OffEff, 106.0 DefEff) while PHX (45-40) barely made the playoffs. PHX is facing sweep elimination at home, which historically generates a desperation performance bump — they scored 109 in G3 at home. I bring the margin in slightly to ~9 points (115-106) vs Vegas's 11.5, acknowledging PHX's home court desperation fight while also factoring in OKC possibly managing star minutes once the game is well in hand. The total of 221 is slightly above Vegas's 215.5, reflecting PHX's increased offensive effort in a must-win environment and OKC's consistently high-powered offense (avg 119-121 in the last 3 games). OKC closes out the sweep on the road.",16,16,0
+42500165,2026-04-27,DEN,MIN,112,107,125,113,True,True,"Vegas has DEN -11.5 with a total of 226.5 (implied 119-107.5), but several factors push me to a tighter game with a lower total:
+
+1. SERIES STATE: MIN leads 3-1 and is playing for a series clinch. They've won 3 straight, including two dominant games in Minnesota (113-96, 112-96). However, returning to Denver for a must-win Game 5 historically creates a more competitive environment for the home team.
+
+2. DEN'S HOME ADVANTAGE: DEN is 29-14 at home this season. Their only win in this series came at home (Game 1: 116-105). A desperate, must-win home game could elevate their performance significantly.
+
+3. SCORING/PACE TRENDS: The last 3 games have been played at a very slow pace (96-103 est.), with DEN scoring only 96 in each of Gms 3-4. Their offense has cratered (34-38% FG, poor 3P%). Even at home with motivation, I don't expect a return to 119. Total of 226.5 feels too high given the recent series rhythm.
+
+4. MIN'S DEFENSIVE DOMINANCE: MIN's def efficiency has been elite (99.5 per 100 in Gm 4). Their defense is the clear identity of this team and travels well.
+
+5. DEVIATION FROM VEGAS: The -11.5 spread feels too large given series context — MIN hasn't blown DEN out in Denver (lost Gm 1 by 11, won Gm 2 by 5). I expect DEN to compete more at home in a must-win, but MIN's momentum and defense keep this close. I predict DEN wins and stays alive, but only by ~5, not 11.5. Total around 219, below the 226.5 O/U.",13,6,7
+42500115,2026-04-28,BOS,PHI,113,102,97,113,False,True,"Vegas has BOS -10.5 with a 214.5 total, implying BOS 112.5 / PHI 102. I'm staying very close to that line with BOS 113 / PHI 102.
+
+Key factors:
+1. SERIES STATE: BOS leads 3-1 with dominant form — 3 wins including two 32-point blowouts. This is a home closeout game at TD Garden, historically a massive BOS advantage.
+2. BOS STRENGTH: Season-best offensive efficiency (118.0) and strong defense (109.8 def eff), going 8-2 in last 10 with a 2W streak. In this series, BOS avg ~114 PPG vs PHI's ~99.5 PPG.
+3. PHI WEAKNESS: 46-40 regular season, below-average defense (113.7 def eff). In last 2 losses, PHI shot 41.3% and 38.9% FG and were outscored by 32 twice. On a 2L streak with poor momentum.
+4. CLOSEOUT GAME DYNAMICS: PHI may show slightly more fight than G4 with their backs against the wall (see their G2 competitive win), preventing a total blowout. This partially offsets BOS's edge, keeping the total near 215.
+5. PACE: The series has played slow (~90-103 pace), consistent with a 214-215 total range.
+Result: BOS wins comfortably at home and clinches the series. Score: BOS 113, PHI 102.",16,11,27
+42500125,2026-04-28,NYK,ATL,111,104,126,97,True,True,"Vegas has NYK favored by -6.5 with a 214.5 total (implied NYK 110.5, ATL 104). I'm landing right at Vegas's implied line with NYK 111, ATL 104 for these reasons:
+
+1. SERIES CONTEXT: Series is tied 2-2. Home court has been dominant — home team won 3 of 4 games. NYK is 2-0 at MSG in this series, holding ATL to 102 and 106 in those games. This is a decisive Game 5.
+
+2. NYK'S HOME ADVANTAGE: NYK went 31-11 at home in the regular season. Their defense at MSG has been suffocating — holding ATL to 102 pts (G1) and 106 pts (G2) and allowing only 109.8 pts/game on the season. MSG crowd in a pivotal Game 5 is a significant factor.
+
+3. ATL'S RECENT STRUGGLES: ATL was blown out by 16 in G4 — 41% FG, 24.4% 3P%, 18 turnovers. Their last-5 scoring average (106.6) is 8 points below their last-10 average, signaling a worrying offensive downtrend. Their defense has also been leaky (115.8 allowed/game).
+
+4. SERIES PACE & TOTAL: All four series games have totals between 212-217 (avg ~214). NYK's defensive pace control has kept ATL well below their season scoring average. The 214.5 Vegas total is well-calibrated to this matchup.
+
+5. NYK'S MOMENTUM: Coming off a dominant 16-point road win in G4 with elite 3P% (45.2%). Their defense in G4 held ATL to 98 points. Confidence and energy are at a high heading into MSG.
+
+Prediction: NYK 111, ATL 104 — NYK wins Game 5 at home to take a 3-2 series lead.",15,7,22
+42500155,2026-04-28,SAS,POR,116,104,114,95,True,True,"Vegas has SAS -10.5 with a 219.5 total (implied 115-104.5). I'm staying very close to Vegas consensus with minor adjustments. SAS leads 3-1 and is closing out at home — maximum motivation. They've won the last two games by +12 and +21, including a dominant +21 blowout in Game 4. POR's offense has collapsed: 43% FG, 18 TOV, only 14 AST in Game 4. SAS is a 65-win elite team (117.4 off eff, 109.1 def eff) while POR is a .500 team struggling on the road (19-24 road record). Series pace has trended low (94–102 est.), keeping scoring somewhat suppressed. The total of 219.5 is slightly above the last two games' average (~228 and ~207), so I'm nudging the total very slightly lower to 220 (116+104). SAS is fully capable of an efficient closeout performance at home. Final: SAS 116, POR 104.",2,9,7
+42500105,2026-04-29,DET,ORL,106,98,116,109,True,True,"Vegas line: DET -10.5, O/U 210.5 (implied DET 110.5, ORL 100.0). ORL leads the series 3-1 and this is a Game 5 elimination game for DET at home. Key data-backed reasons to deviate from Vegas's implied scores:
+
+1. TOTAL TOO HIGH: The 4-game series average total is only ~198.5 pts (213, 181, 218, 182). Both teams are playing at a slow defensive pace (~101 pace in playoff games) with DET's offense collapsed to 88-105 PPG in the last 4 games. ORL's defense has been elite throughout (87-110 def eff in series games). The 210.5 O/U is 12 points above the series average — I shade it down to ~204.
+
+2. SPREAD PARTIALLY SUPPORTED: DET is a desperate back-to-the-wall home team (32-10 at home in regular season), which does support a home win. However, ORL won Game 1 at DET by 11 and has been the better team in 3 of 4 games. DET's shooting has been poor (.378-.403 FG% in last two games). I keep DET winning but narrow the margin to ~8 (from 10.5), consistent with a hard-fought elimination game.
+
+3. DET OFFENSE CONCERN: DET scored only 88 points in Game 4 with 20 turnovers and 20% 3P%. They're on a 2-game losing streak. However, home floor + elimination desperation should provide a bump.
+
+4. ORL OFFENSE: ORL is 8-2 in last 10 and riding a 2-game win streak, but their last-5 scoring avg (102 PPG) shows they also play tight/controlled playoff basketball. They won't open up aggressively on the road in an elimination scenario.
+
+Final prediction: DET 106, ORL 98 — DET survives elimination at home in a defensive grind, keeping the series alive at 3-2, but the total stays well below Vegas's 210.5 line.",10,11,1
+42500135,2026-04-29,CLE,TOR,116,106,125,120,True,True,"Vegas implies CLE 115, TOR 104.5 with a 10.5-point home spread and 219.5 total. Strong data-backed reasons to stay close to Vegas:
+
+1. SERIES HOME/ROAD SPLIT: This series has been completely home-dominant — CLE won G1 by 13 and G2 by 10 at home; TOR won G3 by 22 and G4 by 4 at home. Game 5 returns to CLE, which is their fortress.
+
+2. CLE HOME EFFICIENCY: CLE shot 54.3%/50.0% (G1) and 53.0%/32.5% (G2) at home vs. 44.4%/31.1% and 36.8%/25.0% away — a massive home efficiency gap that strongly favors them in Game 5.
+
+3. TOR SHOOTING REGRESSION AWAY: TOR's 3PT shooting collapsed to 26.9% and 13.3% in their two road losses. Expect another regression away from Scotiabank Arena.
+
+4. CLE'S LOSS CONTEXT: Both CLE losses came in Toronto; returning home should restore their shooting efficiency and defensive intensity.
+
+5. TOTAL: CLE home games in this series averaged ~229 total points vs. ~188 in Toronto, so I nudge the total slightly above Vegas's 219.5 implied split. Final: CLE 116, TOR 106 — a 10-point CLE home win.",9,14,5
+42500175,2026-04-29,LAL,HOU,108,101,93,99,False,True,"Vegas line: LAL -3.5, total 208.5 (implied LAL 106, HOU 102.5). I'm shading LAL slightly higher and HOU slightly lower for the following reasons:
+
+1. SERIES CONTEXT: LAL leads 3-1 and is playing a home series-clincher. They are 3-0 at home in this series, outscoring HOU by an average of +8 at Crypto.com Arena. Motivated, rested, and playing in a familiar environment with a chance to close.
+
+2. HOU ROAD WOES: In 3 away games this series, HOU has averaged only ~96 points (94, 94, 96 in the LAL wins). Their 3P% away from home has been 0.241–0.333, well below their season average. Being road elimination underdogs compounds this.
+
+3. LAL BOUNCE-BACK: LAL's -19 blowout in G4 was an outlier — they had a 3P% of 0.227 and 23 TOV, both extreme negatives. A home bounce-back is expected.
+
+4. PACE & DEFENSIVE SERIES: This series has been played at a low-to-mid pace (87–104 range), with both teams' defenses tightening. Total of ~209 fits the series average of ~207 combined.
+
+5. HOU's season record (53-33, 22-21 away) and away scoring efficiency suggest they are a below-average road team, especially in pressure elimination scenarios.
+
+Final: LAL 108, HOU 101 — LAL wins by 7, covers the spread, total of 209 closely matching Vegas's 208.5.",15,2,13
+42500116,2026-04-30,PHI,BOS,104,110,106,93,True,False,"Vegas implies BOS -6.5 with a 213.5 total (PHI 103.5, BOS 110). I largely align with Vegas, making modest adjustments based on series data:
+
+1. SERIES STATE (BOS leads 3-2): This is Game 6 at PHI — a must-win for the 76ers. PHI has won Games 2 and 5 (both at Boston) by 14-16 points each, so they're capable of big wins, but have been outclassed at home in G3 (-8) and G4 (-32). BOS is the clear series superior.
+
+2. PACE & TOTAL: The last 5 games in this series averaged ~211 combined points. PHI has slowed the pace significantly (~90-96 est.) vs. BOS's 97.3 season average. Nudging the total slightly under to ~214 → ~210-214 range. I land at 214 combined.
+
+3. SPREAD: BOS is the stronger team (59-28, off. eff. 117.8 vs PHI's 113.0) and is road-tested (28-15 away). PHI fighting for survival adds motivation but not enough to overcome the talent gap. Keeping BOS winning by ~6.
+
+4. FINAL: PHI 104 – BOS 110 (BOS wins by 6, total 214). Aligns tightly with Vegas implied scores, with a minor downward nudge on the total reflecting the slow-paced series trend.",2,17,19
+42500126,2026-04-30,ATL,NYK,104,110,89,140,False,False,"NYK leads the series 3-2 and is riding massive momentum after a 29-point blowout win in Game 5 (126–97). NYK has won the last two games by 16 and 29 points, shooting 57%/42-3P in G5, while ATL has scored just 97–98 points in back-to-back losses and is on a 2-game losing streak with a sharp scoring decline (avg 102.6 in last 5 vs 111.6 in last 10). Vegas has NYK as 2.5-point road favorites with a 214.5 total (implied: NYK 108.5, ATL 106). I'm staying close to Vegas's spread (~6-point NYK win) but shading the total slightly down to ~214, as the series pace has been slow (95–102 est. pace in recent games) and NYK's defense has allowed fewer than 100 points in two straight. Atlanta will be more competitive in an elimination home game, but NYK's dominant recent form, superior defensive efficiency (100 per 100 possessions in G5), and proven ability to win in Atlanta (G4: +16) give the Knicks the edge to close out the series. Final: NYK 110, ATL 104.",15,30,45
+42500166,2026-04-30,MIN,DEN,112,107,110,98,True,True,"Game 6 of MIN vs DEN, with MIN leading the series 3-2 and hosting at home. Vegas has DEN as 7.5-point road favorites with a 223.5 total (implied DEN 115.5, MIN 108). However, several data-backed signals push me toward MIN winning at home:
+
+1. HOME-COURT DOMINANCE IN THIS SERIES: The home team has won every single game in the series, and MIN won Games 3 & 4 at home by +17 and +16 respectively. DEN averaged only 96 points in both MIN home games.
+
+2. MIN's HOME DEFENSE: MIN held DEN to defensive efficiencies of ~95 and ~99 per 100 possessions at home (Games 3 & 4), well below DEN's season avg of 119.5 offensive efficiency.
+
+3. DEN'S ROAD SHOOTING STRUGGLES VS MIN: DEN shot 34.1% and 37.9% FG at MIN's arena — well below their season norm.
+
+4. MIN's G5 TURNOVERS (25) WERE AN OUTLIER: MIN had 25 turnovers in the Game 5 blowout loss at DEN — a likely correctable anomaly returning to a controlled home environment.
+
+5. TOTAL SHADE: The 223.5 total is elevated versus series norms at MIN's arena (G3: 209 total, G4: 208 total). I shade under to ~219.
+
+6. Disagreeing with Vegas's winner while staying within 5 points of the implied total (~223.5 → ~219). MIN closes out the series at home, 112-107.",2,9,7
+42500106,2026-05-01,ORL,DET,107,102,79,93,False,True,"Game 6 at ORL, series tied-ish at ORL leading 3-2. Vegas has DET favored by 3.5 on the road (implied 103.5–107.0) reflecting their superior season record (62-25 vs ORL's 48-39) and offensive efficiency edge. However, a critical factor this series has been perfect home-court advantage — the home team has won all 5 games. ORL at home for a potential closeout (Game 6 with chance to advance) provides maximum motivation and crowd energy. ORL's home defense has been exceptional in this series (holding DET to 105 and 88 in Games 3 and 4). I deviate from Vegas's implied winner (DET) to ORL by ~5 points, consistent with the strong home-court pattern in this specific series. Total set at 209 (slightly under 210.5) reflecting this series' tight defensive contests at ORL (avg ~199 in ORL home games). Final: ORL 107, DET 102.",28,9,19
+42500136,2026-05-01,TOR,CLE,106,110,112,110,True,False,"Vegas line: CLE -4.5 on the road, total 218.5, implied TOR 107 / CLE 111.5. This is Game 6 of the CLE-TOR series with CLE leading 3-2.
+
+Key factors:
+1. SERIES PATTERN: TOR has won both home games — G3 (126-104, dominant) and G4 (93-89, defensive grind). CLE's offense has been markedly worse in Toronto (avg ~96 pts) vs. at home (avg ~122 pts).
+2. ELIMINATION PRESSURE: TOR is playing for their season at home — historically teams facing elimination at home play with higher intensity and tighter defense, compressing the margin.
+3. CLE ROAD SHOOTING: CLE shot just 44.4% and 36.8% FG in their two Toronto games vs. 53-54% at home, suggesting a real road shooting depression.
+4. TOTAL SHADE DOWN: The in-series Toronto home games averaged ~210 combined points (230 in G3, 182 in G4), slightly below Vegas's 218.5. I shade the total modestly lower given expected defensive intensity of an elimination game.
+5. VEGAS RESPECT: CLE is still the better team overall (55-32 vs. 48-39, superior efficiency) and leads the series. I keep CLE as the winner but tighten the margin slightly from -4.5 to ~-4, consistent with TOR's home-court edge in this specific matchup.
+
+Prediction: CLE 110, TOR 106 — CLE closes out the series in a competitive road win, but TOR's elimination fight keeps it within a possession.",6,0,6
+42500176,2026-05-01,HOU,LAL,103,98,78,98,False,True,"Vegas has HOU -4.5 with a 202.5 total (implied: HOU 103.5, LAL 99.0), which I largely accept with a slight downward shade on total.
+
+Series context (LAL leads 3-2): HOU has won the last two games (G4 blowout 115-96 at home, G5 road win 99-93), forcing a must-win Game 6 at home. HOU's home record (31-12) is elite, and they've been dominant defensively in recent games.
+
+Key factors supporting HOU win by ~5:
+1. Must-win home-crowd energy for HOU — maximum motivation.
+2. LAL's offense has cratered in G4/G5: 3P% of 22.7% and 25.9%, scoring only 93 and 96 points. Their last-5 avg (101.8 pts) is far below their season avg (115.5).
+3. Series pace has slowed to ~90 possessions in G5, consistent with low-total playoff defense. Recent games combined for ~192 pts each.
+4. HOU's season DEff (110.4) is significantly better than LAL's (114.5), and HOU has smothered LAL offensively at home.
+5. Both teams adequately rested (2 days off since G5 on Apr 29).
+
+Shading total ~2 pts below Vegas (to ~201) given the defensive/slow-pace pattern of the last two games, but staying close to Vegas's implied margin. Final: HOU 103, LAL 98.",25,0,25
+42500117,2026-05-02,BOS,PHI,105,101,100,109,False,True,"Game 7, BOS hosting PHI in a tied 3-3 series. Vegas has BOS -3.5, total 204.5 (implied BOS 104, PHI 100.5). Key factors: (1) Home team is 6-0 in this series — a dominant pattern that strongly favors BOS at TD Garden. (2) PHI enters on a 2-game win streak with excellent defense (93.6 DefEff per 100 in G6) and momentum. (3) BOS is on a 2-game losing streak with poor 3P% (.260, .282) but historically dominant at home this series (G1: +32, G3: +8 away). (4) BOS is the stronger team overall (59-29, 117.6 OffEff) and historically excellent in Game 7s. (5) Game 7 playoff intensity typically suppresses scoring — 204.5 total is appropriate. Staying close to Vegas (BOS 105, PHI 101), nudging BOS just +1 over implied given the home-court effect being historically decisive in this specific series, while keeping PHI competitive given their recent defensive excellence and 2-game momentum.",5,8,13
+42500107,2026-05-03,DET,ORL,104,93,116,94,True,True,"Game 7, DET at home. Vegas favors DET -8.5 with a 201.5 total (implied 105-96.5). Key factors supporting DET winning by ~11: (1) DET is 3-0 at home in this series, ORL is 0-3 away; (2) DET is on a 2-game win streak including a dominant +14 road blowout in G6; (3) DET's defense has been elite in the last 5 games, holding ORL to 95.6 PPG; (4) ORL is on a 2-game skid with a sharp scoring downturn (-8 pts vs last 10); (5) DET is a significantly superior team (63-25 vs 48-40) with better offensive and defensive efficiency; (6) ORL has a losing away record (21-24). I shade the total slightly under Vegas (197 vs 201.5) because the last two games were very low-scoring (G5: 225 total, G6: 172 total — avg ~187), and Game 7 playoff pressure favors defensive intensity. I keep the margin close to Vegas (-8.5) but round up slightly given DET's dominant home series record and momentum.",12,1,11
+42500137,2026-05-03,CLE,TOR,109,100,114,102,True,True,"This is a Game 7 at CLE with the series tied 3-3. Vegas has CLE -8.5 (implied 109-100.5, total 209.5), which I'm closely aligning with based on the following data-backed reasoning:
+
+1. HOME COURT DOMINANCE: The home team has won all 6 prior games in this series. CLE went +13, +10, +5 at home (avg +9.3); TOR went +22, +4, +2 at home. CLE returning home for G7 is a major structural edge — the -8.5 Vegas spread matches the series average home margin almost exactly.
+
+2. CLE'S HOME SHOOTING: CLE shot 54.3%, 53.0%, and 53.1% FG at home in this series vs. 44.4%, 36.8%, 43.0% on the road. Their offense is dramatically better at Rocket Mortgage Arena.
+
+3. TEAM QUALITY GAP: CLE is 55-33 (off eff 116.7) vs. TOR's 49-39 (off eff 113.6). CLE is a clearly superior team playing at home in a winner-take-all game.
+
+4. RECENT FORM: CLE is on a 1-game loss (road) but returns home where they've been dominant. TOR has momentum from G6 but has struggled on the road in this series (3 losses, avg margin -9.3).
+
+5. TOTAL/PACE: Series pace has been 95-105 est. Game 7 defensive intensity typically tightens totals. The 209.5 total is consistent with G6's 222 combined and the grind-it-out playoff nature. I land right at Vegas's implied scores: CLE 109, TOR 100.",5,2,3
+42500211,2026-05-04,NYK,PHI,111,102,137,98,True,True,"Vegas has NYK -7.5 with a total of 212.5, implying NYK 110 / PHI 102.5. I closely align with this line for the following reasons:
+
+1. NYK DOMINANCE: NYK (57-31) is the superior team with a 32-11 home record and strong efficiency metrics (117.9 off / 110.7 def). They just closed out ATL in dominant fashion — winning Games 3, 4, 5 by +16, +29, and +51 respectively — carrying elite momentum and confidence into this series opener.
+
+2. PHI BATTLE-TESTED BUT TAXED: PHI (49-40) rallied from 0-2 down vs BOS to win 3 straight, showing resilience. However, they've been playing low-scoring, grind-it-out games (~92-99 pace, ~96-113 scoring range). Their 3-win streak came at a cost of energy and depth. Coming into MSG on short rest as underdogs.
+
+3. PACE & SCORING: PHI's playoff games averaged ~104.8 PPG last 5 on a lower pace than the regular season — their defense has been tight. NYK's stifling home defense (100 PPG allowed in last 5 games) should keep PHI's scoring in check. I shave the total slightly below 212.5 to ~213 → 111 + 102 = 213.
+
+4. SPREAD AGREEMENT: The -7.5 for NYK reflects their home dominance, current form, and the talent/fatigue gap. PHI's toughness keeps the margin from blowing out, but NYK wins comfortably at home in Game 1.
+
+Final: NYK 111, PHI 102 — closely tracking Vegas with a slight shade on the total given PHI's defensive identity in the playoffs.",26,4,30
+42500231,2026-05-04,SAS,MIN,114,103,102,104,False,True,"Vegas has SAS as a 10.5-point home favorite with a 218.5 total (implied SAS 114.5, MIN 104.0). The data strongly supports this large spread:
+
+1. SAS (66-21) is a substantially better team than MIN (53-35), with superior offensive (117.5 vs 114.7) and defensive (109.0 vs 111.5) efficiency ratings.
+2. SAS's home record (34-9) is elite, and they just closed out Portland in dominant fashion — winning Games 4 and 5 by 21 and 19 points respectively.
+3. SAS's defense in their last 5 games was exceptional, holding opponents to just 100.0 PPG — suggesting MIN's offense will be under significant pressure.
+4. MIN averaged only 113.4 PPG in their last 5 playoff games (vs. DEN), a step down from their season average, and they struggled with 25 turnovers in Game 4.
+5. MIN's away record (24-20) makes them more vulnerable on the road in the playoffs.
+6. Both teams come in well-rested, neutralizing that factor.
+7. Pace: SAS's recent home games trended slow (94–98 pace), slightly suppressing the total. I landed at 217 total vs Vegas's 218.5, a marginal adjustment.
+
+Final prediction: SAS 114 — MIN 103 (SAS wins by 11, total 217).",12,1,13
+42500201,2026-05-05,DET,CLE,108,104,111,101,True,True,"DET is a well-deserved home favorite at -3.5. Key factors: (1) DET had a superior 64-25 season record vs CLE's 56-33, with a dominant 34-10 home mark. (2) DET's defensive efficiency (106.8) is significantly better than CLE's (112.9), and their recent playoff defense has been elite — holding ORL to 79 and 94 in their last two wins. (3) DET closes out their prior series (vs ORL) in 5 games, on a 3-game win streak with serious momentum. (4) Both teams last played 5/3, so rest is equal. (5) Scoring trend: both teams' last 5 playoff games show scoring well below the 217.5 Vegas total — DET averaged only 103.6 and CLE 108.4. I shade the total down to ~212 from 217.5, reflecting playoff defensive intensity and DET's pace control. DET wins at home by ~4 points, consistent with the spread.",3,3,6
+42500221,2026-05-05,OKC,LAL,114,100,108,90,True,True,"Vegas has OKC as a massive -15.5 home favorite with a 212.5 total (implied OKC 114, LAL 98.5). I'm aligning closely with Vegas with a minor +1.5 adjustment to LAL (rounding to 100) given their 4 days of rest since their series-clinching win on May 1.
+
+Key supporting factors:
+1. OKC is the league's best team (68-18) with a dominant home record (36-7) and elite efficiency margins (+11.3 net per 100 possessions). Their defense (106.2 allowed/100) is historically strong.
+2. LAL (57-31) just emerged from a grueling 5-game series vs HOU and has been scoring only ~100 pts/game in their last 5. Their 3-point shooting was volatile (22.7%–42.9%) and they committed 23 turnovers in one game.
+3. OKC just dominated PHX with blowout wins (+35, +13, +12 margins), showing peak playoff form. Their scoring (118.8 avg in last 5) and efficiency are elite.
+4. LAL's defensive efficiency (114.2 allowed/100) is well below OKC's offensive efficiency (117.5), meaning OKC should score freely.
+5. The only adjustment from Vegas: LAL gets 4 full days of rest which slightly helps their legs, nudging their score marginally upward to 100. OKC's implied 114 stays unchanged — they're simply the better team at home.
+
+Final: OKC 114, LAL 100 (OKC wins by 14).",6,10,4

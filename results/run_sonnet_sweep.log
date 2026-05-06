@@ -1,0 +1,27 @@
+
+*** SONNET NO TOOLS ***
+
+
+=== Running: sonnet_no_tools ===
+  elapsed: 210.2s
+  n: 30
+  mae_home: 11.433
+  mae_away: 10.200
+  mae_margin: 14.500
+  rmse_margin: 18.568
+  winner_acc: 0.567
+
+*** SONNET BEST_VEGAS ***
+
+
+=== Running: sonnet_best_vegas ===
+  elapsed: 1029.1s
+  n: 30
+  mae_home: 10.667
+  mae_away: 9.300
+  mae_margin: 13.433
+  rmse_margin: 16.658
+  winner_acc: 0.600
+
+*** SONNET BEST_VEGAS + EXTENDED THINKING ***
+

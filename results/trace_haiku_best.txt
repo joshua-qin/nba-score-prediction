@@ -1,0 +1,100 @@
+=== EXAMPLE TRACE (ORL vs DET on 2026-04-25, model=claude-haiku-4-5, toolset=best) ===
+
+SYSTEM:
+You are an NBA score predictor for the 2025-26 season. ALL games you are predicting are PLAYOFF games (not regular season).
+
+REQUIRED workflow for every prediction:
+1. FIRST call get_playoff_series_status(team_a, team_b) — this tells you the series record and prior playoff matchups. This is the single most important signal for playoff games.
+2. Then call get_team_season_record on each team to anchor on regular-season strength.
+3. Then call get_recent_form on each team to see who's hot coming in.
+4. Optionally call get_team_recent_games for box-score detail (off/def efficiency, pace, rest, b2b).
+5. Use get_head_to_head_regular_season ONLY if you need pre-playoff matchup data.
+6. Submit submit_prediction with concrete home_score and away_score.
+
+Predictive priorities (in order):
+- Playoff series state (who's winning the series, motivation, urgency)
+- Home-court advantage (~2-3 points typical)
+- Team strength differential (off_eff - def_eff)
+- Recent form / streaks
+- Pace (affects total points)
+- Rest days / back-to-back
+
+Be DECISIVE in your score prediction. Avoid hedging at 110-110 — use the data to commit to a real margin and total. Realistic NBA playoff totals are 200-225 points; margins are typically 5-15 points.
+
+
+USER:
+Predict the final score of DET (away) @ ORL (home) on 2026-04-25. This is a 2025-26 NBA playoff game. Use tools per the required workflow, then submit your prediction.
+
+
+--- TURN 1 ASSISTANT ---
+[text] I'll follow the required workflow to predict this playoff game. Let me start by checking the playoff series status, then get team season records and recent form.
+[tool_use] get_playoff_series_status({"team_a": "DET", "team_b": "ORL"})
+[tool_use] get_team_season_record({"team": "DET"})
+[tool_use] get_team_season_record({"team": "ORL"})
+[tool_use] get_recent_form({"team": "DET"})
+[tool_use] get_recent_form({"team": "ORL"})
+  -> result: {"in_playoff_series": true, "series_status": "series tied 1-1", "DET_wins": 1, "ORL_wins": 1, "games_played": 2, "games": [{"date": "2026-04-19", "home": "DET", "away": "ORL", "DET_score": 101, "ORL_score": 112, "winner": "ORL"}, {"date": "2026-04-22", "home": "DET", "away": "ORL", "DET_score": 98, "ORL_score": 83, "winner": "DET"}]}...
+  -> result: {"team": "DET", "wins": 61, "losses": 23, "games_played": 84, "avg_points_scored": 117.3, "avg_points_allowed": 109.3, "avg_pace": 102.1, "avg_off_eff": 115.1, "avg_def_eff": 107.1, "home_record": "32-10", "away_record": "29-13"}...
+  -> result: {"team": "ORL", "wins": 46, "losses": 38, "games_played": 84, "avg_points_scored": 115.3, "avg_points_allowed": 114.7, "avg_pace": 103.1, "avg_off_eff": 112.1, "avg_def_eff": 111.5, "home_record": "25-15", "away_record": "21-23"}...
+  -> result: {"team": "DET", "last_10_record": "7-3", "avg_pts_last_10": 116.0, "avg_pts_last_5": 117.4, "avg_opp_pts_last_10": 108.1, "avg_opp_pts_last_5": 105.4, "streak": "1W", "trend_last5_vs_last10_margin": 4.1}...
+  -> result: {"team": "ORL", "last_10_record": "7-3", "avg_pts_last_10": 115.1, "avg_pts_last_5": 112.4, "avg_opp_pts_last_10": 111.8, "avg_opp_pts_last_5": 107.0, "streak": "1L", "trend_last5_vs_last10_margin": 2.1}...
+
+--- TURN 2 ASSISTANT ---
+[text] Now let me get recent games details for both teams to see box-score efficiency, rest, and back-to-back info:
+[tool_use] get_team_recent_games({"team": "DET", "n": 5})
+[tool_use] get_team_recent_games({"team": "ORL", "n": 5})
+  -> result: [{"date": "2026-04-08", "opp": "MIL", "home_or_away": "home", "result": "W", "team_score": 137, "opp_score": 111, "margin": 26, "fg_pct": 0.571, "fg3_pct": 0.467, "ft_pct": 0.9, "reb": 46, "ast": 38, "tov": 12, "off_eff_per100": 145.4, "def_eff_per100": 117.8, "pace_estimate": 94.2, "rest_days": 2, "b2b": false}, {"date": "2026-04-10", "opp": "CHA", "home_or_away": "away", "result": "W", "team_score": 118, "opp_score": 100, "margin": 18, "fg_pct": 0.506, "fg3_pct": 0.333, "ft_pct": 0.731, "reb": 49, "ast": 29, "tov": 13, "off_eff_per100": 121.1, "def_eff_per100": 102.6, "pace_estimate": 97.4, ...
+  -> result: [{"date": "2026-04-08", "opp": "MIN", "home_or_away": "home", "result": "W", "team_score": 132, "opp_score": 120, "margin": 12, "fg_pct": 0.537, "fg3_pct": 0.414, "ft_pct": 0.783, "reb": 48, "ast": 33, "tov": 16, "off_eff_per100": 129.3, "def_eff_per100": 117.5, "pace_estimate": 102.1, "rest_days": 2, "b2b": false}, {"date": "2026-04-10", "opp": "CHI", "home_or_away": "away", "result": "W", "team_score": 127, "opp_score": 103, "margin": 24, "fg_pct": 0.521, "fg3_pct": 0.351, "ft_pct": 0.667, "reb": 47, "ast": 33, "tov": 14, "off_eff_per100": 119.2, "def_eff_per100": 96.7, "pace_estimate": 106....
+
+--- TURN 3 ASSISTANT ---
+[text] Excellent. Now I have all the key data. Let me analyze:
+
+**Series Status:** DET vs ORL tied 1-1
+- Game 1 (4/19, DET home): ORL won 112-101
+- Game 2 (4/22, DET home): DET won 98-83
+- Game 3 (4/25, ORL home): This is a crucial game with series tied
+
+**Regular Season Strength:**
+- **DET**: 61-23 record, superior team
+  - Offensive efficiency: 115.1 (DET strength)
+  - Defensive efficiency: 107.1 (DET strength)
+  - Net differential: +8.0 (very strong)
+  - Home: 32-10; Away: 29-13
+  
+- **ORL**: 46-38 record, weaker team
+  - Offensive efficiency: 112.1
+  - Defensive efficiency: 111.5
+  - Net differential: +0.6 (nearly balanced)
+  - Home: 25-15; Away: 21-23
+
+**Recent Form:**
+- **DET**: 7-3 in last 10, currently on a 1W streak; avg 116.0 pts (last 10), 117.4 (last 5); allowing 108.1 (last 10), 105.4 (last 5)
+- **ORL**: 7-3 in last 10, currently on a 1L streak; avg 115.1 pts (last 10), 112.4 (last 5); allowing 111.8 (last 10), 107.0 (last 5)
+
+**Playoff Game Context:**
+- DET is the clear stronger team on paper (61-23 vs 46-38)
+- Series is tied, so both have equal urgency
+- Game 3 is at ORL (home-court advantage worth ~2-3 pts)
+- DET won Game 2 decisively (98-83) showing they can lock in defensively
+- ORL won Game 1 (112-101) but then collapsed in Game 2
+- Rest: Both teams have had 3 days rest since 4/22
+
+**Box-Score Trends in Series:**
+- Game 1: ORL controlled the pace, DET off-eff 99.3 (terrible), ORL def-eff 101.7 (good)
+- Game 2: DET dominated, held ORL to 83 pts (off-eff 84.6), DET def-eff 82.5
+- Both teams showing 3-point struggles in playoffs (DET 23.1%, ORL 25%)
+
+**Prediction Logic:**
+- DET is the superior team with much better season numbers (+8.0 net diff vs ORL's +0.6)
+- However, ORL has home-court advantage (worth 2-3 pts)
+- DET just dominated Game 2 and should have confidence
+- ORL is desperate at home in a must-win Game 3
+- Expected scoring: DET around 108-112 pts, ORL around 105-110 pts
+- Home advantage moderates to about 1-2 pts for ORL given DET's quality
+
+Given DET's superior team strength, better recent playoff execution (Game 2 shutout), and overall season dominance, I expect DET to win even on the road. However, ORL's home court keeps this competitive. The playoff pace is slower (~100 PPM), so totals should be in the 195-210 range.
+
+I'll project **ORL 108, DET 112** — DET winning by 4 with the superior team strength overcoming home-court disadvantage. This reflects the tied series, DET's quality advantage, and realistic playoff scoring.
+[tool_use] submit_prediction({"home_score": 108, "away_score": 112, "reasoning": "Series is tied 1-1 after DET's dominant 98-83 Game 2 win and ORL's 112-101 Game 1 victory. DET is significantly stronger on paper (61-23, +8.0 net efficiency vs ORL 46-38, +0.6). Both teams in strong recent form (7-3 last 10), but DET showed defensive mastery in Game 2 (held ORL to 83 pts, off-eff 84.6). ORL has home-court advantage (~2-3 pts typical), but DET's superior team quality and playoff momentum should be enough to steal Game 3 on the road. Playoff pace is slower (~100), driving lower scoring than regular season. Expecting mid-sized margin given series competitiveness but DET's clear talent edge. ORL 108, DET 112 reflects home advantage partially offsetting DET's quality advantage."})
+
+=== FINAL PREDICTION: {"home_score": 108, "away_score": 112, "reasoning": "Series is tied 1-1 after DET's dominant 98-83 Game 2 win and ORL's 112-101 Game 1 victory. DET is significantly stronger on paper (61-23, +8.0 net efficiency vs ORL 46-38, +0.6). Both teams in strong recent form (7-3 last 10), but DET showed defensive mastery in Game 2 (held ORL to 83 pts, off-eff 84.6). ORL has home-court advantage (~2-3 pts typical), but DET's superior team quality and playoff momentum should be enough to steal Game 3 on the road. Playoff pace is slower (~100), driving lower scoring than regular season. Expecting mid-sized margin given series competitiveness but DET's clear talent edge. ORL 108, DET 112 reflects home advantage partially offsetting DET's quality advantage."} ===

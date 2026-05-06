@@ -1,0 +1,16 @@
+
+*** GPT-5-MINI NO TOOLS ***
+
+
+=== Running: gpt5mini_no_tools ===
+Error on game 42500125: Model didn't call submit_prediction
+  elapsed: 242.9s
+  n: 29
+  mae_home: 11.621
+  mae_away: 11.724
+  mae_margin: 14.586
+  rmse_margin: 19.164
+  winner_acc: 0.586
+
+*** GPT-5 BEST_VEGAS ***
+

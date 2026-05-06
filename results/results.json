@@ -1,0 +1,134 @@
+[
+  {
+    "name": "baseline_avg_last5",
+    "notes": "predicts each team's avg score over their last 5 games",
+    "elapsed_sec": 0.0,
+    "n": 30,
+    "mae_home": 11.5,
+    "mae_away": 10.4,
+    "mae_margin": 14.167,
+    "rmse_margin": 16.995,
+    "winner_acc": 0.533
+  },
+  {
+    "name": "haiku-4-5_no_tools",
+    "notes": "just team names + date, no tools, uses general knowledge",
+    "elapsed_sec": 54.0,
+    "n": 30,
+    "mae_home": 11.6,
+    "mae_away": 10.6,
+    "mae_margin": 14.733,
+    "rmse_margin": 18.459,
+    "winner_acc": 0.6
+  },
+  {
+    "name": "haiku-4-5_with_recent_games",
+    "notes": "1 tool: get_team_recent_games",
+    "elapsed_sec": 185.9,
+    "n": 30,
+    "mae_home": 12.267,
+    "mae_away": 9.4,
+    "mae_margin": 14.6,
+    "rmse_margin": 18.048,
+    "winner_acc": 0.567
+  },
+  {
+    "name": "haiku_richer_3tools",
+    "notes": "3 tools (recent_rich, h2h, season_record); rich box-score stats inc. eff, pace, rest, b2b",
+    "elapsed_sec": 350.6,
+    "n": 30,
+    "mae_home": 11.667,
+    "mae_away": 11.133,
+    "mae_margin": 12.533,
+    "rmse_margin": 16.346,
+    "winner_acc": 0.633
+  },
+  {
+    "name": "baseline_always_home",
+    "notes": "constant 110-105 home win; tests home court advantage as a flat prior",
+    "elapsed_sec": 0.0,
+    "n": 30,
+    "mae_home": 11.1,
+    "mae_away": 10.533,
+    "mae_margin": 14.633,
+    "rmse_margin": 19.029,
+    "winner_acc": 0.6
+  },
+  {
+    "name": "haiku_max_5tools",
+    "notes": "5 tools: rich recent + h2h + season + playoff_series + recent_form",
+    "elapsed_sec": 369.0,
+    "n": 30,
+    "mae_home": 11.333,
+    "mae_away": 10.133,
+    "mae_margin": 13.867,
+    "rmse_margin": 16.976,
+    "winner_acc": 0.567
+  },
+  {
+    "name": "haiku_best",
+    "notes": "Forced workflow: playoff_series first, then season/recent_form/recent_games. h2h is regular-season-only.",
+    "elapsed_sec": 497.0,
+    "n": 30,
+    "mae_home": 11.567,
+    "mae_away": 9.633,
+    "mae_margin": 13.0,
+    "rmse_margin": 16.864,
+    "winner_acc": 0.667
+  },
+  {
+    "name": "baseline_vegas",
+    "notes": "Real closing Vegas spreads + totals from ESPN. Predicts implied scores.",
+    "elapsed_sec": 0.0,
+    "n": 30,
+    "mae_home": 10.333,
+    "mae_away": 10.067,
+    "mae_margin": 13.8,
+    "rmse_margin": 17.205,
+    "winner_acc": 0.6
+  },
+  {
+    "name": "haiku_best_vegas",
+    "notes": "best toolset + Vegas line tool. System prompt instructs to use Vegas as strong prior, deviate only with specific reasons.",
+    "elapsed_sec": 515.2,
+    "n": 30,
+    "mae_home": 10.6,
+    "mae_away": 9.867,
+    "mae_margin": 14.533,
+    "rmse_margin": 17.451,
+    "winner_acc": 0.567
+  },
+  {
+    "name": "sonnet_no_tools",
+    "notes": "claude-sonnet-4-6, no tools - tests raw model knowledge",
+    "elapsed_sec": 210.2,
+    "n": 30,
+    "mae_home": 11.433,
+    "mae_away": 10.2,
+    "mae_margin": 14.5,
+    "rmse_margin": 18.568,
+    "winner_acc": 0.567
+  },
+  {
+    "name": "gpt5mini_no_tools",
+    "notes": "gpt-5-mini, no tools - tests raw model knowledge (parallel to haiku no_tools)",
+    "elapsed_sec": 242.9,
+    "n": 29,
+    "mae_home": 11.621,
+    "mae_away": 11.724,
+    "mae_margin": 14.586,
+    "rmse_margin": 19.164,
+    "winner_acc": 0.586
+  },
+  {
+    "name": "sonnet_best_vegas",
+    "notes": "claude-sonnet-4-6 with best_vegas toolset",
+    "elapsed_sec": 1029.1,
+    "n": 30,
+    "mae_home": 10.667,
+    "mae_away": 9.3,
+    "mae_margin": 13.433,
+    "rmse_margin": 16.658,
+    "winner_acc": 0.6
+  }
+]

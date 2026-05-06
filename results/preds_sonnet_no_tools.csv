@@ -1,0 +1,316 @@
+game_id,date,home_team,away_team,pred_home,pred_away,actual_home,actual_away,actual_home_won,pred_home_won,reasoning,home_err,away_err,margin_err
+42500103,2026-04-25,ORL,DET,112,104,113,105,True,True,"Predicting Orlando Magic (home) vs. Detroit Pistons (away) on April 25, 2026:
+
+1. **Home court advantage**: Orlando playing at home gives them a typical ~3-point edge.
+2. **Team trajectories**: The Magic have been a young, improving team built around Franz Wagner and Paolo Banchero, with strong defense and athleticism. By 2026, they should be a solidified playoff-caliber squad. Detroit has also been rebuilding with Cade Cunningham leading the way, but likely still developing.
+3. **Defensive identity**: Orlando has been one of the better defensive teams in the East, which could limit Detroit's scoring opportunities.
+4. **Late-season context**: An April 25 game could be a playoff or play-in scenario, where home teams tend to perform well under pressure.
+
+Predicting a competitive game with Orlando pulling ahead in the fourth quarter: **ORL 112, DET 104**.",1,1,0
+42500124,2026-04-25,ATL,NYK,112,108,98,114,False,True,"Predicting a close game between the New York Knicks (NYK) and Atlanta Hawks (ATL) on April 25, 2026. Key factors considered:
+
+1. **Context**: Late April likely falls during the NBA Playoffs or the tail end of the regular season, adding intensity to the matchup.
+2. **Home court advantage**: The Atlanta Hawks playing at State Farm Arena benefit from home crowd support, giving them a slight edge.
+3. **Team tendencies**: Both the Knicks and Hawks tend to play competitive, mid-scoring games. The Knicks are a defensively oriented team, while the Hawks rely on offensive firepower (e.g., Trae Young's playmaking).
+4. **Recent trends**: The Knicks have been a playoff-caliber team, but road games in Atlanta can be tough. The Hawks, when healthy and at home, are capable of pulling off wins against strong Eastern Conference opponents.
+5. **Scoring pace**: Both teams play at a moderate pace, suggesting a score in the 108–115 range for each side.
+
+Predicted result: ATL 112, NYK 108 — a narrow Hawks home victory.",14,6,20
+42500143,2026-04-25,PHX,OKC,108,116,109,121,False,False,"Based on the 2025-26 season context:
+
+1. **OKC Thunder** have been one of the NBA's elite teams, led by Shai Gilgeous-Alexander and a deep, young roster. They are strong both offensively and defensively and likely a top seed or contender in the Western Conference playoffs.
+
+2. **Phoenix Suns** have been rebuilding/transitioning and are projected to be a mid-to-lower tier team in the West, making them an underdog in this matchup.
+
+3. **April 25 timing** suggests this could be a playoff game (first or second round). OKC's defensive intensity and overall depth give them the edge.
+
+4. **Road performance**: OKC has shown the ability to win on the road due to their balanced attack and elite guard play.
+
+Prediction: OKC wins a competitive game, 116–108, with SGA leading the way.",1,5,4
+42500164,2026-04-25,MIN,DEN,112,105,112,96,True,True,"For this April 25, 2026 matchup between the Denver Nuggets (away) and Minnesota Timberwolves (home), here's my reasoning:
+
+1. **Home court advantage**: The Timberwolves playing at Target Center gives them a meaningful edge, typically worth 2-3 points in the NBA.
+
+2. **Team context**: Minnesota has been a strong defensive team built around elite rim protection (Rudy Gobert) and wing versatility (Anthony Edwards). Denver relies heavily on Nikola Jokic's playmaking and scoring, with a supporting cast of shooters.
+
+3. **Late-season/playoff timing**: A late April game likely carries playoff or playoff-seeding implications, meaning both teams will be playing with intensity and potentially in the postseason.
+
+4. **Historical trends**: These two teams tend to play physical, competitive games. Denver is a strong road team, but Minnesota's defense at home is among the best in the league.
+
+5. **Pace and scoring**: Both teams play at a moderate pace. Minnesota's defense can limit Denver's transition opportunities, keeping the score in the low-to-mid 100s.
+
+Prediction: Minnesota wins at home in a competitive game, 112–105.",0,9,9
+42500114,2026-04-26,PHI,BOS,108,112,96,128,False,False,"Based on historical trends and team performance context for a late April 2026 NBA game (likely playoff time):
+
+1. **Boston Celtics (BOS)** have been one of the Eastern Conference's elite teams, with strong perimeter shooting, defensive versatility, and playoff experience. They are a slight road favorite given their consistent performance.
+
+2. **Philadelphia 76ers (PHI)** have home-court advantage at Wells Fargo Center, which typically adds a small boost, but their roster health and depth have been question marks in recent seasons.
+
+3. **Playoff intensity**: Late April games are high-stakes, typically lower-scoring and tightly contested. Both teams are capable defenders.
+
+4. **Scoring estimate**: Boston edges out a close road win, with Tatum/Brown leading the way for the Celtics, while Philly puts up a competitive effort at home.
+
+Final prediction: BOS 112, PHI 108 — a tight Celtics road win.",12,16,28
+42500134,2026-04-26,TOR,CLE,108,114,93,89,True,False,"Predicting CLE (Cleveland Cavaliers) over TOR (Toronto Raptors) on the road. Here's my reasoning:
+
+1. **Team Strength**: The Cavaliers have been a strong, well-rounded team built around elite defense and balanced scoring (Donovan Mitchell, Darius Garland, Evan Mobley, Jarrett Allen). The Raptors have been in a rebuilding phase and generally weaker than Cleveland.
+
+2. **Late-Season Context (April 26)**: This date falls near the end of the regular season or potentially in early playoff rounds. The Cavaliers have consistently been one of the better teams in the Eastern Conference, making them favorites even on the road.
+
+3. **Historical Trends**: Cleveland has shown strong road performance due to their defensive identity and star power. Toronto's Scotiabank Arena crowd provides a boost, giving the Raptors a slight home advantage reflected in the close margin.
+
+4. **Scoring Pace**: Both teams tend to play at a moderate pace with controlled, defensive-minded basketball, projecting a game in the 108–115 total scoring range per side.
+
+Final prediction: **CLE 114, TOR 108** — a Cavaliers road win by 6 points.",15,25,10
+42500154,2026-04-26,POR,SAS,114,109,93,114,False,True,"Here's my reasoning for this San Antonio Spurs (away) vs. Portland Trail Blazers (home) matchup on 2026-04-26:
+
+1. **Home Court Advantage**: Portland playing at the Moda Center typically provides a meaningful boost. Home teams win roughly 60% of NBA games.
+
+2. **Team Trajectories**: By late April 2026, both teams are in a rebuilding phase. The Spurs, anchored by Victor Wembanyama, are developing but still young. Portland has been rebuilding around Scoot Henderson and young talent as well.
+
+3. **Late Season Context**: This is a late-April game, which falls near the end of the regular season or potentially in play-in territory. Both teams may be battling for positioning in the Western Conference standings.
+
+4. **Offensive Pace**: Both teams trend toward up-tempo, younger rosters with moderate scoring outputs. A final score in the 109–114 range reflects a competitive, moderately-paced game.
+
+5. **Slight Edge to Portland**: Home court and a balanced young roster give Portland a slight edge to win a close game.
+
+**Prediction: Portland 114, San Antonio 109**",21,5,26
+42500174,2026-04-26,HOU,LAL,112,107,115,96,True,True,"Based on the matchup between the Los Angeles Lakers (away) and the Houston Rockets (home) on April 26, 2026 — likely a playoff or late-season game — here's my reasoning:
+
+1. **Home Court Advantage**: The Houston Rockets benefit from playing at home, which historically adds ~3 points on average.
+2. **Team Trajectories**: By the 2025-26 season, the Houston Rockets are projected to be a young, ascending team (built around Alperen Şengün, Jalen Green, etc.) capable of competing at a high level. The Lakers remain competitive but aging.
+3. **Pace & Style**: Both teams play at a moderate pace. Houston's defensive intensity at home and interior presence gives them an edge.
+4. **Late-Season/Playoff Context**: April 26 suggests a playoff or play-in game, where home teams historically perform well.
+
+Prediction: Houston Rockets win 112–107.",3,11,14
+42500104,2026-04-27,ORL,DET,112,104,94,88,True,True,"Predicting Orlando Magic (home) over Detroit Pistons (away) based on several factors:
+
+1. **Home court advantage**: Orlando playing at home gives them a typical ~3-point edge.
+2. **Team trajectory**: By late April 2026, Orlando Magic are expected to continue building on their young core (Paolo Banchero, Franz Wagner) and should be a competitive playoff-caliber team.
+3. **Detroit Pistons**: While the Pistons are rebuilding with Cade Cunningham leading the way, they are likely still developing and may not yet match Orlando's cohesion and depth.
+4. **Late-season context**: A late April game suggests playoff positioning or play-in stakes, which typically benefits the more experienced and cohesive Magic squad playing at home.
+5. **Scoring averages**: Both teams project around 108–115 points per game by 2026, with Orlando having the edge at home.
+
+Final prediction: Orlando Magic 112, Detroit Pistons 104.",18,16,2
+42500144,2026-04-27,PHX,OKC,108,118,122,131,False,False,"Here's my reasoning for OKC (away) vs. PHX (home) on 2026-04-27:
+
+1. **OKC Thunder** have been one of the NBA's elite teams, built around Shai Gilgeous-Alexander and a deep, young core. They are consistently among the top seeds in the Western Conference and are strong road performers.
+
+2. **Phoenix Suns** have been in a transitional/rebuilding phase, with roster uncertainties and inconsistent performance. They are unlikely to match OKC's talent and cohesion.
+
+3. **Late April context**: This game likely falls near the end of the regular season or in the playoffs. OKC would have strong motivation to perform, while PHX may be playing out the string.
+
+4. **Pace & scoring**: OKC plays at a high level on both ends. PHX's home court advantage provides a slight boost, but not enough to overcome OKC's talent gap.
+
+Prediction: OKC wins on the road, 118–108.",14,13,1
+42500165,2026-04-27,DEN,MIN,112,108,125,113,True,True,"Here's my reasoning for this playoff-likely matchup between the Minnesota Timberwolves (MIN) and Denver Nuggets (DEN) on April 27, 2026:
+
+1. **Home Court Advantage**: Denver playing at Ball Arena has historically been a significant factor, especially with the altitude giving the Nuggets a notable edge over visiting teams.
+
+2. **Denver's Core Strength**: Nikola Jokić remains one of the most dominant forces in the NBA, and the Nuggets' system under their coaching staff is well-suited for late-season/playoff basketball. Denver's depth and two-way play make them tough at home.
+
+3. **Minnesota's Competitiveness**: The Timberwolves, with Anthony Edwards leading the charge and strong defensive personnel (Rudy Gobert, etc.), are a legitimate contender and capable of keeping games close.
+
+4. **Historical Trends**: Nuggets vs. Timberwolves games tend to be physical, low-to-mid scoring affairs with strong defense on both sides. Scoring in the 105–115 range is typical.
+
+5. **Late April Context**: This is likely a playoff game (first or second round), where intensity is high and scoring can be slightly suppressed due to defensive effort.
+
+Predicted final: **DEN 112, MIN 108** — a close Denver home win driven by Jokić's efficiency and home court advantage.",13,5,8
+42500115,2026-04-28,BOS,PHI,112,101,97,113,False,True,"Here's my reasoning for this BOS vs. PHI matchup on April 28, 2026:
+
+1. **Boston Celtics (Home Advantage):** The Celtics are consistently one of the NBA's elite teams, with strong home-court performance at TD Garden. Their deep roster, strong defense, and championship-caliber play make them heavy favorites at home.
+
+2. **Philadelphia 76ers (Away):** The Sixers are a competitive team but have historically struggled with consistency, injuries, and road performance. Playing in Boston makes it even tougher.
+
+3. **Playoff Context (Late April):** A late-April game suggests either a playoff matchup or the final stretch of the regular season, both of which favor the more experienced and deeper Celtics squad.
+
+4. **Historical Matchup Trends:** Boston has historically dominated Philadelphia in recent seasons, particularly at home, often winning by 10+ points.
+
+5. **Scoring Pace:** Both teams play at a moderate pace with strong defenses, suggesting a controlled, mid-range scoring game rather than a high-scoring shootout.
+
+**Prediction: BOS 112, PHI 101** — The Celtics pull away in the second half behind their balanced offense and stifling defense.",15,12,27
+42500125,2026-04-28,NYK,ATL,112,104,126,97,True,True,"Here's my reasoning for this late April 2026 matchup between the Atlanta Hawks (away) and New York Knicks (home):
+
+1. **Home Court Advantage**: The Knicks playing at Madison Square Garden enjoy a significant home court advantage, especially in high-stakes late-season or potential playoff games.
+
+2. **Team Strength**: The New York Knicks have been a consistently strong team built around Jalen Brunson, OG Anunoby, and Karl-Anthony Towns. They project as a top-4 Eastern Conference team. The Atlanta Hawks have been a mid-tier to lottery-level team.
+
+3. **Late April Context**: Games on April 28 typically fall in the final days of the regular season or early playoff rounds. The Knicks would be motivated and likely at or near full strength.
+
+4. **Pace & Scoring**: Both teams play at a moderate pace. Knicks tend to control games defensively at home, while the Hawks rely on Trae Young's playmaking to keep them competitive.
+
+5. **Historical Trends**: The Knicks have generally outperformed the Hawks in head-to-head matchups at MSG in recent seasons.
+
+Prediction: Knicks win at home, 112–104.",14,7,21
+42500155,2026-04-28,SAS,POR,114,104,114,95,True,True,"Based on team trends and contextual factors for this late-April 2026 NBA game:
+
+1. **San Antonio Spurs (Home)**: By late April 2026, the Spurs — led by Victor Wembanyama — are expected to be a significantly improved team. Home-court advantage at the AT&T Center is a notable factor. Wembanyama's continued development gives SAS a strong two-way presence.
+
+2. **Portland Trail Blazers (Away)**: Portland is in a rebuilding phase, likely still developing young talent. Away games late in the season tend to be challenging for rebuilding squads.
+
+3. **Home-court advantage**: NBA home teams win roughly 57–60% of games, and San Antonio's crowd is historically passionate.
+
+4. **Late-season context**: Both teams may have varying playoff implications, but SAS is projected to be the stronger squad by this point in development.
+
+Prediction: Spurs win a moderately competitive game at home, 114–104.",0,9,9
+42500105,2026-04-29,DET,ORL,108,104,116,109,True,True,"Here's my reasoning for this April 29, 2026 matchup between the Orlando Magic (away) and Detroit Pistons (home):
+
+1. **Home-court advantage**: Detroit plays better at home, and the Pistons have shown significant improvement as a young, developing squad heading into the 2025-26 season.
+
+2. **Late-season context**: An April 29 game could be a playoff or play-in game, making it competitive and closely contested.
+
+3. **Team trajectories**: Detroit's young core (Cade Cunningham, etc.) continues to develop, while Orlando's Magic (Paolo Banchero, Franz Wagner) are also a rising team. Both are evenly matched Eastern Conference squads.
+
+4. **Pace and style**: Both teams tend to play at a moderate pace with strong defense, leading to a lower-scoring, grind-it-out game typical of playoff-style basketball.
+
+5. **Slight home edge**: Giving Detroit a narrow edge at home in what is expected to be a close, defensive battle.
+
+Prediction: Detroit 108, Orlando 104.",8,5,3
+42500135,2026-04-29,CLE,TOR,112,98,125,120,True,True,"Based on several factors:
+
+1. **Home Court Advantage**: Cleveland benefits from playing at home (Rocket Mortgage FieldHouse), which typically adds ~3 points of advantage.
+
+2. **Team Strength**: As of the 2025-26 season, Cleveland Cavaliers have been a strong Eastern Conference contender with a deep, well-coached roster led by Donovan Mitchell, Darius Garland, and Evan Mobley. Toronto Raptors have been in a rebuilding phase, making them a significant underdog against a playoff-caliber Cavs team.
+
+3. **Late-Season Context (April 29)**: This date falls near the end of the regular season or early playoffs. Cleveland, as a likely playoff team, would be motivated to secure seeding, while Toronto may be in a lottery position with less urgency.
+
+4. **Historical Trends**: Cleveland has consistently outperformed Toronto in recent head-to-head matchups, and their defensive rating and interior presence give them a notable edge.
+
+Prediction: CLE 112, TOR 98 — a comfortable Cavaliers home win.",13,22,9
+42500175,2026-04-29,LAL,HOU,112,106,93,99,False,True,"Predicting LAL vs HOU on 2026-04-29:
+
+1. **Home Court Advantage**: The Lakers playing at Crypto.com Arena benefit from strong home crowd support, typically worth ~3 points.
+
+2. **Team Context**: By late April 2026, this could be a playoff or end-of-season game. Both LAL and HOU have been competitive teams — the Lakers with veteran star power and the Rockets with a young, athletic core led by Alperen Şengün and Jalen Green.
+
+3. **Pace & Style**: Houston plays a fast-paced, high-energy style, while the Lakers tend to be more half-court and methodical. The Lakers' half-court execution and experience edge gives them a slight advantage in a close game.
+
+4. **Scoring Trends**: Both teams average in the 110–115 PPG range. Expecting a competitive, moderately-paced game with the Lakers pulling ahead in the fourth quarter.
+
+Final prediction: Lakers 112, Rockets 106.",19,7,12
+42500116,2026-04-30,PHI,BOS,108,112,106,93,True,False,"Predicting a close Boston Celtics victory over the Philadelphia 76ers. Here's my reasoning:
+
+1. **Boston Celtics** are historically one of the NBA's elite franchises and have been a powerhouse in recent seasons (2024-2026), with a deep, versatile roster built around stars like Jayson Tatum and Jaylen Brown.
+
+2. **Philadelphia 76ers** are competitive at home and can put up a fight, especially with home-court energy, but have faced roster uncertainty and injury concerns in recent years.
+
+3. **Late April** suggests this is likely a playoff or end-of-season game, where Boston typically elevates its performance and defensive intensity.
+
+4. **Road performance**: The Celtics have demonstrated strong road performance in high-stakes games, making them a slight favorite even in Philadelphia.
+
+5. **Scoring trends**: Both teams play at a moderate pace with strong half-court offenses, leading to a moderately scored game in the 108–112 range.
+
+Final score: BOS 112, PHI 108 — a tight, competitive game with Boston pulling ahead late.",2,19,17
+42500126,2026-04-30,ATL,NYK,112,108,89,140,False,True,"Predicting a close game between the New York Knicks (away) and Atlanta Hawks (home) on 2026-04-30. Key factors considered:
+
+1. **Home Court Advantage**: The Atlanta Hawks playing at State Farm Arena typically get a boost from their home crowd, which historically helps teams win close games.
+
+2. **Team Trajectories**: The Knicks are a competitive Eastern Conference team with strong two-way play led by players like Jalen Brunson and Karl-Anthony Towns. The Hawks, with Trae Young, can put up big offensive numbers, especially at home.
+
+3. **Late-Season Context**: A late April game could be a playoff or play-in game situation, making it tightly contested. Both teams are capable of high-scoring affairs.
+
+4. **Pace & Style**: The Hawks tend to push the pace and score efficiently at home. The Knicks are solid defensively but can be vulnerable to high-octane offenses.
+
+5. **Historical Trends**: These two teams tend to play competitive, relatively high-scoring games. A narrow home win feels appropriate given the Hawks' offensive firepower at home.
+
+Final prediction: ATL 112, NYK 108.",23,32,55
+42500166,2026-04-30,MIN,DEN,112,106,110,98,True,True,"Predicting a Minnesota Timberwolves home win over the Denver Nuggets. Key factors:
+
+1. **Home court advantage**: MIN playing at Target Center gives them a notable edge, especially in a late-season/playoff-calendar game.
+2. **Minnesota's defensive identity**: The Timberwolves have been one of the NBA's elite defensive teams, anchored by Rudy Gobert and Anthony Edwards' improving two-way play. They can limit Denver's half-court offense.
+3. **Nikola Jokić matchup**: Jokić will likely post solid numbers, but Minnesota's frontcourt depth (Gobert, Julius Randle/KAT depending on roster) can make things difficult.
+4. **Anthony Edwards**: Edwards is a dynamic scorer who can take over games, especially at home.
+5. **Denver's road struggles**: The Nuggets historically perform slightly worse on the road, particularly against elite defensive teams.
+
+Projected final: MIN 112, DEN 106 — a competitive game where Minnesota's home defense and Edwards' scoring carry the Wolves to victory.",2,8,6
+42500106,2026-05-01,ORL,DET,108,101,79,93,False,True,"Predicting Orlando Magic vs. Detroit Pistons on 2026-05-01 (likely a playoff game given the May date):
+
+1. **Home Court Advantage**: Orlando has a strong home court advantage at the Kia Center, which typically boosts performance by 3-4 points.
+2. **Team Trajectories**: The Magic have been a rising defensive powerhouse built around Paolo Banchero and Franz Wagner, with a young but cohesive core. The Pistons, while improved with Cade Cunningham leading the rebuild, are still developing.
+3. **Defensive Identity**: Orlando's elite defense (one of the best in the league) should contain Detroit's offense, keeping the Pistons' scoring in check.
+4. **Playoff Context**: In a playoff setting, the Magic's home-court edge and defensive scheme give them a comfortable win at home.
+
+Final Prediction: Orlando Magic 108, Detroit Pistons 101.",29,8,21
+42500136,2026-05-01,TOR,CLE,108,112,112,110,True,False,"Predicting a close game between the Cleveland Cavaliers (CLE) and the Toronto Raptors (TOR) on May 1, 2026. Key considerations:
+
+1. **Cleveland Cavaliers** have been a consistently competitive team, built around young talent like Donovan Mitchell, Darius Garland, and Evan Mobley. They are typically a playoff-caliber squad with strong defense and efficient offense.
+
+2. **Toronto Raptors** have been in a rebuilding phase, developing young players like Scottie Barnes. While they can be competitive at home (Scotiabank Arena), they may lack the overall firepower of a more established team.
+
+3. **Home court advantage** gives Toronto a slight boost, but Cleveland's overall roster depth and experience edge them out in a tight road win.
+
+4. **Historical averages**: NBA scores typically fall in the 105–120 range in the modern era.
+
+Prediction: CLE wins a close road game, 112–108.",4,2,6
+42500176,2026-05-01,HOU,LAL,112,107,78,98,False,True,"Predicting a Houston Rockets home win over the Los Angeles Lakers on May 1, 2026. Key factors considered:
+
+1. **Home Court Advantage**: The Rockets playing at home in Houston typically provides a meaningful boost, especially in a playoff-caliber matchup in early May.
+
+2. **Houston's Trajectory**: The Rockets have been building a young, athletic core (Alperen Şengün, Jalen Green, etc.) that should be competitive or better by the 2025-26 season, making them a tough out at home.
+
+3. **LAL Road Challenges**: The Lakers historically can be inconsistent on the road, and a May 1 game likely carries playoff implications, adding pressure.
+
+4. **Pace & Scoring**: Both teams favor up-tempo, mid-to-high scoring games, leading to a projected combined score in the 219-point range.
+
+5. **Slight Houston Edge**: Home court advantage and Houston's projected improvement give them a narrow 5-point victory, 112–107.",34,9,25
+42500117,2026-05-02,BOS,PHI,112,101,100,109,False,True,"Based on historical trends and team strengths:
+
+1. **Home Court Advantage**: The Boston Celtics have one of the best home records in the NBA at TD Garden, which is a significant factor — especially in playoff/late-season games.
+
+2. **BOS Strength**: The Celtics have been a dominant team, with elite two-way play, strong depth, and excellent coaching. They rank among the top teams in both offensive and defensive efficiency.
+
+3. **PHI Uncertainty**: The Philadelphia 76ers have faced ongoing roster uncertainty (injuries, roster construction issues), making consistency a challenge, particularly in road games against elite teams.
+
+4. **Head-to-Head**: Boston has historically performed well against Philadelphia, especially at home in high-stakes matchups.
+
+5. **May Date Context**: A May 2 game suggests a playoff setting, where Boston's experience and home crowd give them a notable edge.
+
+Prediction: **BOS 112 – PHI 101**",12,8,20
+42500107,2026-05-03,DET,ORL,108,104,116,94,True,True,"Predicting a Detroit Pistons home win over the Orlando Magic in this May 2026 matchup. Here's my reasoning:
+
+1. **Home Court Advantage**: The Pistons benefit from playing at home, which typically adds a 2-4 point edge in competitive NBA games.
+
+2. **Detroit's Trajectory**: The Pistons have been a rapidly improving young team, with Cade Cunningham leading a talented core. By May 2026 (likely playoffs or late season), Detroit's development arc projects them as a competitive squad.
+
+3. **Orlando's Situation**: The Magic, led by Paolo Banchero, are also a young, developing team. While talented, their offensive limitations and youth could be a factor in a tight, defense-oriented game.
+
+4. **Style Matchup**: Both teams lean toward defense-first, half-court oriented play, suggesting a lower-scoring, competitive contest rather than a high-scoring affair.
+
+5. **Close Game**: Given both teams' defensive identities and relative parity, a close game is expected with Detroit edging it out at home.
+
+Final prediction: **Detroit 108, Orlando 104**",8,10,18
+42500137,2026-05-03,CLE,TOR,112,98,114,102,True,True,"Predicting CLE over TOR on 2026-05-03. Cleveland has been one of the stronger franchises in the Eastern Conference, with home-court advantage playing a significant role. The Cavaliers typically perform well at Rocket Mortgage FieldHouse, leveraging their defensive identity and consistent backcourt play. Toronto, in a rebuilding/transitional phase, is likely outmatched on the road against a well-organized Cleveland squad. Expecting Cleveland to win comfortably by ~14 points in a game where their depth and home support make the difference.",2,4,2
+42500211,2026-05-04,NYK,PHI,108,101,137,98,True,True,"Predicting a New York Knicks home win over the Philadelphia 76ers. Key factors:
+
+1. **Home court advantage**: MSG is one of the most electric home courts in the NBA, and the Knicks have historically performed well there, especially in playoff/late-season settings.
+
+2. **Team context**: By May 4, 2026, this could be a playoff matchup. The Knicks have been building a strong roster around Jalen Brunson, OG Anunoby, and their core, while the 76ers have faced injury and roster uncertainty concerns heading into this period.
+
+3. **Matchup dynamics**: The Knicks' defensive identity and physical style tends to slow down opponents, keeping Philadelphia's scoring in check. New York's half-court offense and late-game execution under Tom Thibodeau gives them an edge at home.
+
+4. **Scoring trends**: Both teams lean toward mid-range, half-court oriented offenses, suggesting a moderate-scoring game in the low-to-mid 100s.
+
+Final prediction: NYK 108, PHI 101.",29,3,32
+42500231,2026-05-04,SAS,MIN,112,108,102,104,False,True,"Predicting a close game between the Minnesota Timberwolves (MIN) and San Antonio Spurs (SAS) on May 4, 2026. Key factors considered:
+
+1. **Home Court Advantage**: The Spurs benefit from playing at home, which typically adds a modest edge in close playoff/late-season matchups.
+
+2. **Team Trajectories**: By 2026, the Spurs — built around Victor Wembanyama and a developing young core — are expected to be a competitive and rising team. The Timberwolves, anchored by Anthony Edwards and Karl-Anthony Towns (or a rebuilt roster), remain a strong Western Conference contender.
+
+3. **Pace & Style**: Both teams trend toward mid-to-high scoring games. The Spurs' athleticism and the Timberwolves' offensive firepower suggest a competitive, relatively high-scoring affair.
+
+4. **Slight Home Edge**: San Antonio edges out the win at home in a tightly contested game, 112–108.",10,4,6
+42500201,2026-05-05,DET,CLE,108,112,111,101,True,False,"Predicting a close game between the Cleveland Cavaliers (away) and Detroit Pistons (home). The Cavaliers have historically been the stronger franchise with better talent and playoff experience. CLE edges out DET in a competitive game, 112-108. The Pistons, as a young and improving team, keep it close at home but fall short against Cleveland's superior depth and star power. Both teams score in a typical NBA range around 108-115 points.",3,11,14
+42500221,2026-05-05,OKC,LAL,112,104,108,90,True,True,"Based on the following factors:
+
+1. **OKC Home Advantage**: The Oklahoma City Thunder have been one of the NBA's elite teams, boasting a strong home record and a young, dynamic roster led by Shai Gilgeous-Alexander. Home court in the playoffs is a significant edge.
+
+2. **OKC's Defensive Strength**: The Thunder are known for their elite defense and depth, making it difficult for opponents to score efficiently, including a Lakers squad that can be inconsistent offensively.
+
+3. **LAL Offensive Weapons**: The Lakers, led by LeBron James and/or Anthony Davis, have enough firepower to keep it competitive, but OKC's pace, defensive schemes, and depth give them the advantage.
+
+4. **Playoff Context (May 5, 2026)**: This is likely a playoff game, where home teams historically perform better. OKC's youth and energy at home should carry the day.
+
+5. **Scoring Trends**: Both teams tend to play in the 105–115 range in playoff settings, with OKC edging out a solid home win.
+
+**Final Prediction: OKC 112, LAL 104**",4,14,10

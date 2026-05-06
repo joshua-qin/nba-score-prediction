@@ -1,0 +1,21 @@
+
+=== Running: haiku_best_vegas ===
+  elapsed: 515.2s
+  n: 30
+  mae_home: 10.600
+  mae_away: 9.867
+  mae_margin: 14.533
+  rmse_margin: 17.451
+  winner_acc: 0.567
+
+=== ALL RESULTS ===
+                       name  n  mae_home  mae_away  mae_margin  rmse_margin  winner_acc  elapsed_sec                                                                                                                     notes
+         baseline_avg_last5 30    11.500    10.400      14.167       16.995       0.533          0.0                                                                    predicts each team's avg score over their last 5 games
+         haiku-4-5_no_tools 30    11.600    10.600      14.733       18.459       0.600         54.0                                                                  just team names + date, no tools, uses general knowledge
+haiku-4-5_with_recent_games 30    12.267     9.400      14.600       18.048       0.567        185.9                                                                                             1 tool: get_team_recent_games
+        haiku_richer_3tools 30    11.667    11.133      12.533       16.346       0.633        350.6                                 3 tools (recent_rich, h2h, season_record); rich box-score stats inc. eff, pace, rest, b2b
+       baseline_always_home 30    11.100    10.533      14.633       19.029       0.600          0.0                                                     constant 110-105 home win; tests home court advantage as a flat prior
+           haiku_max_5tools 30    11.333    10.133      13.867       16.976       0.567        369.0                                                        5 tools: rich recent + h2h + season + playoff_series + recent_form
+                 haiku_best 30    11.567     9.633      13.000       16.864       0.667        497.0                  Forced workflow: playoff_series first, then season/recent_form/recent_games. h2h is regular-season-only.
+             baseline_vegas 30    10.333    10.067      13.800       17.205       0.600          0.0                                                   Real closing Vegas spreads + totals from ESPN. Predicts implied scores.
+           haiku_best_vegas 30    10.600     9.867      14.533       17.451       0.567        515.2 best toolset + Vegas line tool. System prompt instructs to use Vegas as strong prior, deviate only with specific reasons.
